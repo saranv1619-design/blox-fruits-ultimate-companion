@@ -5,19 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#111827">
     <meta name="description" content="A personal Blox Fruits progress and collection tracker.">
-    <title>Blox Fruits Ultimate Companion</title>
-   <link rel="stylesheet" href="style.css">
-  <script src="data.js" defer></script>
-  <script src="storage.js" defer></script>
-  <script src="dashboard.js" defer></script>
-  <script src="app.js" defer></script>
+    <title>Blox Fruits - OBITO Scripts</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/storage.js" defer></script>
+    <script src="assets/js/dashboard.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
   </head>
   <body>
     <div class="app-shell">
       <aside class="sidebar" aria-label="Main navigation">
         <a class="brand" href="#" aria-label="Blox Fruits Companion home">
-          <span class="brand-mark" aria-hidden="true">B</span>
-          <span class="brand-copy"><strong>BLOX FRUITS</strong><small>ULTIMATE COMPANION</small></span>
+          <span class="brand-mark" aria-hidden="true">O</span>
+          <span class="brand-copy"><strong>Obito</strong><small>OBITO Scripts</small></span>
         </a>
         <nav class="nav-list">
           <button class="nav-link active" type="button" data-view="dashboard"><span aria-hidden="true">⌂</span> Overview</button>
@@ -34,7 +34,7 @@
 
       <main class="main-content">
         <header class="topbar">
-          <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">B</span><strong>BF COMPANION</strong></div>
+          <div class="mobile-brand"><span class="brand-mark" aria-hidden="true">O</span><strong>Obito</strong></div>
           <div class="breadcrumb"><span>COMPANION</span><span class="crumb-divider">/</span><strong id="current-section">OVERVIEW</strong></div>
           <div class="topbar-right">
             <span class="save-status" id="save-status"><i aria-hidden="true"></i> Saved on this device</span>
@@ -46,7 +46,7 @@
           <div class="welcome-row">
             <div>
               <p class="eyebrow"><span class="eyebrow-line"></span> YOUR JOURNEY</p>
-              <h1 id="welcome-title">Player <span class="accent-text">overview.</span></h1>
+              <h1 id="welcome-title">Player's <span class="accent-text">overview.</span></h1>
               <p class="subheading">Your personal progress hub. Update it as you play.</p>
             </div>
             <button class="primary-button" id="fruit-shortcut" type="button">Open fruit collection <span aria-hidden="true">→</span></button>
@@ -60,6 +60,7 @@
               <span class="panel-icon" aria-hidden="true">♙</span>
             </div>
             <form class="profile-form" id="profile-form">
+              <label>Player name <input id="player-name" type="text" maxlength="24" value="Obito" autocomplete="nickname"></label>
               <label>Current level <input id="player-level" type="number" min="1" max="2800" value="1" inputmode="numeric"></label>
               <label>Current sea
                 <select id="profile-sea">

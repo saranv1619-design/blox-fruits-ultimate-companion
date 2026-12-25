@@ -86,6 +86,8 @@
   }
 
   function renderProfile() {
+    document.getElementById('player-name').value = state.playerName;
+    document.querySelector('.avatar').textContent = state.playerName.charAt(0).toUpperCase();
     document.getElementById('player-level').value = state.level;
     document.getElementById('profile-sea').value = state.sea;
     document.getElementById('player-money').value = state.money || '';
@@ -303,7 +305,10 @@
     }
   }));
   document.getElementById('profile-form').addEventListener('change', (event) => {
-    if (event.target.id === 'player-level') {
+    if (event.target.id === 'player-name') {
+      state.playerName = event.target.value.trim().slice(0, 24) || 'Obito';
+      persist('Player name updated', `Player name set to ${state.playerName}`);
+    } else if (event.target.id === 'player-level') {
       const previous = state.level;
       state.level = clamp(event.target.value, 1, data.levelCap);
       if (previous !== state.level) persist('Level updated', `Level updated to ${state.level}`);

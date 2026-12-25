@@ -30,7 +30,7 @@ button { color: inherit; }
   padding: 28px 17px 18px; background: #101723; border-right: 1px solid #202b3a;
 }
 .brand { display: flex; align-items: center; gap: 12px; padding: 0 8px; color: inherit; text-decoration: none; }
-.brand-mark { display: grid; width: 38px; height: 38px; place-items: center; border-radius: 12px; background: linear-gradient(145deg, #6be4bf, #35b79e); color: #0a211d; font: 800 24px Outfit, sans-serif; box-shadow: 0 6px 20px #48c8a433; }
+.brand-mark { display: inline-flex; width: 38px; height: 38px; align-items: center; justify-content: center; padding: 0; border-radius: 50%; background: linear-gradient(145deg, #6be4bf, #35b79e); color: #0a211d; font: 800 24px Outfit, sans-serif; line-height: 1; box-shadow: 0 6px 20px #48c8a433; }
 .brand-copy { display: grid; gap: 3px; font-family: Outfit, sans-serif; letter-spacing: .07em; }
 .brand-copy strong { font-size: 13px; }
 .brand-copy small { color: var(--muted); font-size: 9px; font-weight: 600; letter-spacing: .14em; }
@@ -54,7 +54,7 @@ button { color: inherit; }
 .topbar-right { display: flex; align-items: center; gap: 17px; }
 .save-status { display: flex; align-items: center; gap: 7px; color: #93a2b3; font-size: 11px; }
 .save-status i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 9px #61dfbd88; }
-.avatar { width: 33px; height: 33px; border: 1px solid #3c5165; border-radius: 50%; background: #233144; color: var(--accent); font-weight: 700; cursor: default; }
+.avatar { display: inline-flex; width: 33px; height: 33px; align-items: center; justify-content: center; padding: 0; border: 1px solid #3c5165; border-radius: 50%; background: #233144; color: var(--accent); font-weight: 700; line-height: 1; cursor: default; }
 .mobile-brand { display: none; }
 .view { max-width: 1180px; margin: 0 auto; padding-top: 39px; }
 .view[hidden] { display: none; }
@@ -312,7 +312,7 @@ h1 { margin: 0; font-size: clamp(32px, 3.2vw, 43px); font-weight: 600; letter-sp
   .topbar { height: 59px; }
   .breadcrumb { display: none; }
   .mobile-brand { display: flex; align-items: center; gap: 8px; font: 700 10px Outfit, sans-serif; letter-spacing: .06em; }
-  .mobile-brand .brand-mark { width: 29px; height: 29px; border-radius: 9px; font-size: 18px; }
+  .mobile-brand .brand-mark { width: 29px; height: 29px; border-radius: 50%; font-size: 18px; }
   .topbar-right { gap: 10px; }
   .save-status { font-size: 9px; }
   .view { padding-top: 27px; }

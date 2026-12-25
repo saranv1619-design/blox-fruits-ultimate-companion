@@ -4,7 +4,7 @@ A responsive, fan-made **browser companion dashboard** for personal Blox Fruits 
 
 ## What is implemented
 
-- **Overview:** level, sea, race, money and fragments notes; level checkpoints; aggregate completion; category completion cards; open goals and recent activity.
+- **Overview:** editable player name (defaults to “Obito”), level, sea, race, money and fragments notes; level checkpoints; aggregate completion; category completion cards; open goals and recent activity.
 - **Quest and boss checklists:** starter records include sea, location and recommended-level fields where supplied. Completion updates are recorded in the local activity list.
 - **Progress modules:** fruit collection, rarity labels, mastery, user-entered awakening progress and notes; fighting-style mastery; raid awakening-move counts; Haki/Aura stage progress; race and Draco notes; event, exploration, material and accessory checklists; achievements and Elite Hunter target count.
 - **Dojo:** all eight named belt-stage challenge entries with their listed requirements.

@@ -19,6 +19,7 @@ window.CompanionStorage = (() => {
         .forEach((item) => { records[item.id] = { ...records[item.id], done: true }; });
 
       return {
+        playerName: typeof saved.playerName === 'string' && saved.playerName.trim() ? saved.playerName.trim().slice(0, 24) : 'Obito',
         level: Number.isFinite(saved.level) ? saved.level : 1,
         sea: ['First Sea', 'Second Sea', 'Third Sea'].includes(saved.sea) ? saved.sea : 'First Sea',
         money: Number.isFinite(saved.money) ? saved.money : 0,
@@ -31,7 +32,7 @@ window.CompanionStorage = (() => {
       };
     } catch (error) {
       console.warn('Could not read saved companion data; using a fresh local profile.', error);
-      return { level: 1, sea: 'First Sea', money: 0, fragments: 0, race: '', records: {}, goals: [], activity: [] };
+      return { playerName: 'Obito', level: 1, sea: 'First Sea', money: 0, fragments: 0, race: '', records: {}, goals: [], activity: [] };
     }
   }
 
