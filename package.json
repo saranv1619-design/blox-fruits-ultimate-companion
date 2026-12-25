@@ -1,0 +1,9 @@
+{
+  "name": "blox-fruits-ultimate-companion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A fan-made Blox Fruits progress tracker and fruit guide.",
+  "scripts": {
+    "check": "node --check assets/js/data.js && node --check assets/js/storage.js && node --check assets/js/dashboard.js && node --check assets/js/app.js"
+  }
+}
